@@ -1,0 +1,11 @@
+# Contributing
+
+Testing Locally:
+
+```shell
+asdf plugin test <plugin-name> <plugin-url> [--asdf-tool-version <version>] [--asdf-plugin-gitref <git-ref>] [test-command*]
+
+asdf plugin test c3x https://github.com/carnei-ro/asdf-c3x.git "c3x --version"
+```
+
+Tests are automatically run in GitHub Actions on push and PR.
